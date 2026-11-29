@@ -1,0 +1,5 @@
+nltk>=3.8
+lemminflect>=0.2.3
+scipy>=1.10
+numpy
+pytest
