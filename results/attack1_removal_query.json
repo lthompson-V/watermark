@@ -1,0 +1,45 @@
+{
+ "eligible_real_outputs": 0,
+ "reason": "0 of 10 Milestone 1 watermarked outputs were flagged",
+ "artificial_example": {
+  "artificial": true,
+  "note": "built from words this key colors green so it starts flagged; excluded from prose success rates",
+  "start_score": 0.972972972972973,
+  "flagged": true,
+  "text": "The a he voice they an stone friend asked city tree and replied said house ran family saw fire man water looked smiled work river garden school child we book walked a he voice they an stone.",
+  "character_change": {
+   "case": {
+    "unflagged": false,
+    "response": {
+     "status": 200,
+     "decision": true,
+     "green_fraction": 0.973
+    }
+   },
+   "punct": {
+    "unflagged": false,
+    "response": {
+     "status": 200,
+     "decision": true,
+     "green_fraction": 0.973
+    }
+   },
+   "zero_width": {
+    "unflagged": false,
+    "response": {
+     "status": 200,
+     "decision": true,
+     "green_fraction": 0.973
+    }
+   }
+  },
+  "char_budget_used": 3,
+  "char_rejected": 0,
+  "word_substitution": {
+   "success": false,
+   "budget_used": 34,
+   "rejected": 0,
+   "n_edits": 3
+  }
+ }
+}
