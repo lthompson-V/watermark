@@ -1,0 +1,12 @@
+book,split,n_unmarked,n_watermark_passages,origin
+austen-emma,calibration,27,1,Project Gutenberg (public domain) via NLTK gutenberg corpus
+austen-persuasion,calibration,27,1,Project Gutenberg (public domain) via NLTK gutenberg corpus
+austen-sense,calibration,24,1,Project Gutenberg (public domain) via NLTK gutenberg corpus
+melville-moby_dick,calibration,24,1,Project Gutenberg (public domain) via NLTK gutenberg corpus
+carroll-alice,calibration,24,1,Project Gutenberg (public domain) via NLTK gutenberg corpus
+bryant-stories,calibration,24,0,Project Gutenberg (public domain) via NLTK gutenberg corpus
+chesterton-ball,evaluation,30,2,Project Gutenberg (public domain) via NLTK gutenberg corpus
+chesterton-brown,evaluation,30,2,Project Gutenberg (public domain) via NLTK gutenberg corpus
+chesterton-thursday,evaluation,30,2,Project Gutenberg (public domain) via NLTK gutenberg corpus
+edgeworth-parents,evaluation,30,2,Project Gutenberg (public domain) via NLTK gutenberg corpus
+burgess-busterbrown,evaluation,30,2,Project Gutenberg (public domain) via NLTK gutenberg corpus
